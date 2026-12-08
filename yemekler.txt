@@ -1,0 +1,6 @@
+
+Mercimek Corbasi;mercimek,sogan,havuc;1;95.00;180
+Ezogelin;mercimek,bulgur,pirinc;1;100.00;210
+Menemen;domates,biber,yumurta;2;199.65;320
+Karnıyarık;patlican,kiyma,domates;2;346.06;540
+Mantı;hamur,kiyma,yogurt;2;319.44;610
